@@ -1,8 +1,8 @@
 # SAA-C03 Study Guide: AWS Certified Solutions Architect – Associate
 
-A free, open study guide for the **AWS Certified Solutions Architect – Associate (SAA-C03)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **AWS Certified Solutions Architect – Associate (SAA-C03)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full lesson for every topic.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -59,7 +59,7 @@ That is 4 domains and 14 topics. Spend your time in proportion to the weights: t
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: Design Secure Architectures
 
@@ -161,10 +161,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for SAA-C03
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [SAA-C03 revision notes](https://www.savemycert.com/revision/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [SAA-C03 revision notes](https://www.savemycert.com/revision/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [SAA-C03 practice questions](https://www.savemycert.com/practice/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [SAA-C03 mock exam](https://www.savemycert.com/mocks/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [SAA-C03 mock exam](https://www.savemycert.com/mocks/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [SAA-C03 cheat sheet](https://www.savemycert.com/cheat-sheet/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -175,9 +175,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [AWS Certified Solutions Architect – Associate (SAA-C03) exam guide](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html): the official source (Amazon Web Services)
 - [SAA-C03 certification overview](https://www.savemycert.com/certifications/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide)
-- [SAA-C03 revision notes](https://www.savemycert.com/revision/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide): every lesson, free to read
+- [SAA-C03 revision notes](https://www.savemycert.com/revision/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide): every lesson, free with an account
 - [SAA-C03 practice questions](https://www.savemycert.com/practice/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide): with an explanation on every option
-- [SAA-C03 mock exams](https://www.savemycert.com/mocks/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide): full-length and timed
+- [SAA-C03 mock exams](https://www.savemycert.com/mocks/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [SAA-C03 cheat sheet](https://www.savemycert.com/cheat-sheet/aws-solutions-architect-associate/?utm_source=github&utm_medium=readme&utm_campaign=saa-c03-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
